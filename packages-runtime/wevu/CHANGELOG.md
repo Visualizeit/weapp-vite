@@ -1,5 +1,12 @@
 # wevu
 
+## 7.16.2
+
+### Patch Changes
+
+- Updated dependencies:
+  - @wevu/compiler@7.16.2
+
 ## 7.16.1
 
 ### Patch Changes

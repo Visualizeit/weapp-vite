@@ -6411,6 +6411,10 @@ create-weapp-vite@3.10.1:
     - stack-1583
     - stack-1584
     - vite-plus-hmr-host
+create-weapp-vite@3.10.2:
+  dir: packages/create-weapp-vite
+  intents:
+    - fix-ci-runtime-paths
 create-weapp-vite@3.2.0:
   dir: packages/create-weapp-vite
   intents:
@@ -7613,6 +7617,10 @@ weapp-vite@7.16.1:
     - stack-1583
     - stack-1584
     - vite-plus-hmr-host
+weapp-vite@7.16.2:
+  dir: packages/weapp-vite
+  intents:
+    - fix-ci-runtime-paths
 weapp-vite@7.2.0:
   dir: packages/weapp-vite
   intents:

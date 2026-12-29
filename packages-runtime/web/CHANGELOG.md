@@ -1,5 +1,12 @@
 # @weapp-vite/web
 
+## 2.4.2
+
+### Patch Changes
+
+- Updated dependencies:
+  - wevu@7.16.2
+
 ## 2.4.1
 
 ### Patch Changes

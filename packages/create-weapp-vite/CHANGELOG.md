@@ -1,5 +1,14 @@
 # create-weapp-vite
 
+## 3.10.2
+
+### Patch Changes
+
+- fix(weapp-vite): 修复 Bun CLI 宿主解析和 Windows 原生异步依赖路径匹配。
+
+- Updated dependencies:
+  - @weapp-vite/language-service@0.1.14
+
 ## 3.10.1
 
 ### Patch Changes

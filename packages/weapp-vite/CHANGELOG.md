@@ -1,5 +1,17 @@
 # weapp-vite
 
+## 7.16.2
+
+### Patch Changes
+
+- fix(weapp-vite): 修复 Bun CLI 宿主解析和 Windows 原生异步依赖路径匹配。
+
+- Updated dependencies:
+  - @weapp-vite/ast@7.16.2
+  - @weapp-vite/language-service@0.1.14
+  - @weapp-vite/web@2.4.2
+  - wevu@7.16.2
+
 ## 7.16.1
 
 ### Patch Changes
